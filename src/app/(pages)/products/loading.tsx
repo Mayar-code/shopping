@@ -1,0 +1,16 @@
+
+import React from 'react'
+
+export default function loading() {
+  return (
+    <div>
+        <div className="spinner">
+  <div className="bounce1" />
+  <div className="bounce2" />
+  <div className="bounce3" />
+</div>
+
+</div>
+    
+  )
+}
